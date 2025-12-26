@@ -1,0 +1,60 @@
+[
+	{
+		"id": "7bb89d29-c52f-4686-8956-6c6099e7fa8d",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "",
+		"action": "Register Success",
+		"created_at": "2025-12-26T15:40:23.9136811+07:00"
+	},
+	{
+		"id": "830c3837-27c3-4a16-a72b-7b09881ae582",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "",
+		"action": "Login Success",
+		"created_at": "2025-12-26T15:40:31.3067018+07:00"
+	},
+	{
+		"id": "778f900a-71fe-4de4-b650-08079548262b",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "",
+		"action": "Login Success",
+		"created_at": "2025-12-26T15:51:39.5174236+07:00"
+	},
+	{
+		"id": "78ed1de5-d5cb-4169-84a0-07995eb59285",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "f598167a-b835-4f14-99c6-0babde8df4f4",
+		"action": "Payment",
+		"amount": 100000,
+		"created_at": "2025-12-26T15:52:19.7508341+07:00"
+	},
+	{
+		"id": "c62921a4-d810-4e36-b6bd-5c34ebb5cd31",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "",
+		"action": "Login Success",
+		"created_at": "2025-12-26T15:59:59.3138801+07:00"
+	},
+	{
+		"id": "60c1eb99-3091-45f0-bfa1-d422091cdfc7",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "",
+		"action": "Logout",
+		"created_at": "2025-12-26T16:00:37.8558181+07:00"
+	},
+	{
+		"id": "3860cda0-dc3f-47a8-bb2c-3eebe04c8cdc",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "",
+		"action": "Login Success",
+		"created_at": "2025-12-26T20:42:20.1548522+07:00"
+	},
+	{
+		"id": "cdfb9205-e606-42a8-8ffd-39cb5359603f",
+		"customer_id": "3b1ec87b-7cd9-43a7-b31e-0bd899df3b34",
+		"merchant_id": "f598167a-b835-4f14-99c6-0babde8df4f4",
+		"action": "Payment",
+		"amount": 100000,
+		"created_at": "2025-12-26T20:43:09.7117417+07:00"
+	}
+]
